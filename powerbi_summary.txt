@@ -1,0 +1,60 @@
+Power BI Report – Step by Step Summary
+
+1.  Data Source Connection
+
+-   Connected data sources (Excel / SQL / etc.)
+-   Verified data load without errors
+
+2.  Data Transformation (Power Query)
+
+-   Cleaned columns
+-   Changed data types
+-   Removed null / unwanted rows
+-   Applied necessary filters
+
+3.  Data Model
+
+-   Created relationships between tables
+-   Verified cardinality & cross-filter direction
+-   Optimized model structure
+
+4.  Calculations (DAX)
+
+-   Created measures for KPIs
+-   Used aggregations (SUM, COUNT, etc.)
+-   Validated calculation logic
+
+5.  Visualizations
+
+-   Added cards, charts, tables, maps
+-   Adjusted formatting & colors
+-   Applied conditional formatting where needed
+
+6.  Filters & Interactions
+
+-   Configured slicers
+-   Set visual interactions
+-   Tested filtering behavior
+
+7.  Design & Layout
+
+-   Ensured visual alignment
+-   Maintained consistent theme
+-   Improved readability
+
+8.  Validation & Testing
+
+-   Cross-checked numbers with source
+-   Tested edge cases
+-   Verified performance
+
+9.  Publishing
+
+-   Published to Power BI Service
+-   Verified online report behavior
+
+10. Final Notes
+
+-   Report is ready for usage / sharing
+-   Future improvements can include additional KPIs or drill-through
+    pages
